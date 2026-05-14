@@ -1,0 +1,38 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Connecting constellation lines -->
+  <path
+    d="M47 42 L78 78 L119 61"
+    stroke="white"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M78 78 L65 123"
+    stroke="white"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Large star -->
+  <path
+    d="M42.5 16
+       L49.8 34.7
+       L69.8 32.3
+       L54.5 45.4
+       L63.1 63.6
+       L45.9 53.1
+       L31.2 66.9
+       L35.9 47.3
+       L18.3 37.6
+       L38.4 36"
+    fill="white"
+  />
+
+  <!-- Constellation nodes -->
+  <circle cx="78" cy="78" r="10" fill="white"/>
+  <circle cx="119" cy="61" r="11" fill="white"/>
+  <circle cx="65" cy="123" r="11" fill="white"/>
+</svg>
